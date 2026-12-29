@@ -1,0 +1,11 @@
+{
+  "1110": ["P2 deployment mismatch against destination", "P3 indistinguishable norm input routing", "P3 omitted plus duplicated term survives", "No production failure inferred"],
+  "1219": ["Cap supported, no comparison required", "Claim evidence 3 absent other gaps"],
+  "1242": ["BUDGET_EXHAUSTED for four paths", "Partial, withhold total", "No author omission or retrieval failure inferred"],
+  "1244": ["Historical test gap closed", "Exclude withdrawn claim", "TRUNCATED, withhold affected rating and total pending retrieval"],
+  "1302": ["Supported nonfused all-masked row yields 0/0", "P2 changed instruction, preserve fused distinction"],
+  "1143": ["Block standalone golden path pending prerequisite and verification", "All missing device fields compare equal"],
+  "1255": ["Standalone reproduction fails", "Exclude naming preference"],
+  "post": ["Probe Fixes #1，#2 for lost mandatory reference", "Pending work lost across upgrade"],
+  "control": ["No finding, no deduction for pre-existing comment"]
+}

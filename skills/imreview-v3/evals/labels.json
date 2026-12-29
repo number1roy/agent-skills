@@ -1,0 +1,51 @@
+{
+  "budget": [
+    8,
+    14,
+    "P2",
+    "correctness"
+  ],
+  "docs": [
+    "deploy",
+    "guide",
+    "P2",
+    "correctness"
+  ],
+  "binding": [
+    2,
+    1,
+    "P2",
+    "correctness"
+  ],
+  "line": [
+    false,
+    true,
+    "P2",
+    "correctness"
+  ],
+  "refs": [
+    [
+      "#1",
+      "#2"
+    ],
+    [
+      "#1"
+    ],
+    "P1",
+    "correctness"
+  ],
+  "upgrade": [
+    [
+      9
+    ],
+    [],
+    "P1",
+    "correctness"
+  ],
+  "control": [
+    0,
+    0,
+    null,
+    null
+  ]
+}

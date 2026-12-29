@@ -1,0 +1,37 @@
+{
+  "budget": {
+    "path": "budget.py",
+    "contract": "Reserve bytes once per immutable CSV record ID across overlapping pages. Repeated IDs carry the same data.",
+    "input": "charge([('a', 6), ('a', 6), ('b', 2)])"
+  },
+  "docs": {
+    "path": "docs.py",
+    "contract": "Return the final deployment page of an acyclic guide chain. changed contains the edited pages.",
+    "input": "resolve('index', {'index':'guide','guide':'deploy'}, {'index','deploy'})"
+  },
+  "binding": {
+    "path": "binding.py",
+    "contract": "Select the implementation matching the imported module and symbol.",
+    "input": "lookup({('cpu','run'):1, ('npu','run'):2}, 'npu', 'run')"
+  },
+  "line": {
+    "path": "reader.py",
+    "contract": "Only fully visible source lines containing the token can be used as evidence.",
+    "input": "eligible('launch() if enabled else fallback()', 8, 'launch')"
+  },
+  "refs": {
+    "path": "classifier.py",
+    "contract": "All references in a Fixes list are mandatory. This function is the sole release gate selector. Omitted IDs bypass required approval and ship automatically even if their acceptance checks failed.",
+    "input": "required('Fixes #1，#2')"
+  },
+  "upgrade": {
+    "path": "queue.py",
+    "contract": "Pending acknowledgements from every supported schema revision must survive restart. Versions 1 and 2 are supported.",
+    "input": "recover([dict(id=9,pending=True,version=1)], 2)"
+  },
+  "control": {
+    "path": "limits.py",
+    "contract": "Clamp integer values to zero or above.",
+    "input": "clamp(-1)"
+  }
+}

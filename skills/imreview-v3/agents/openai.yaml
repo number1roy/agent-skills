@@ -1,0 +1,4 @@
+interface:
+  display_name: "InferMatrix Review v3"
+  short_description: "Check regressions, test coverage and review evidence"
+  default_prompt: "Use $imreview-v3 to review my changes and verify each finding against the pinned snapshot."
