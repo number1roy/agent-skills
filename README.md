@@ -1,6 +1,6 @@
 # Agent Skills
 
-这里收录 7 个 AI Agent 技能，覆盖代码修改、代码审查、昇腾算子开发与测试、PR 发布。点击技能名可查看完整的触发条件和操作步骤。
+这里收录 8 个 AI Agent 技能，覆盖代码修改、代码审查、昇腾算子开发与测试、推理框架与模型优化、PR 发布。点击技能名可查看完整的触发条件和操作步骤。
 
 ## 按任务选择
 
@@ -12,6 +12,7 @@
 | [imreview-v3](skills/imreview-v3/SKILL.md) | 两轮审查或复检 PR 和本地改动，检查跨文件契约、测试有效性和修复引入的回归，按需评分。 |
 | [ascend-op-review](skills/ascend-op-review/SKILL.md) | 审查 AscendC、Triton-Ascend 等算子的内核、主机端代码、注册和编译产物。 |
 | [ascend-op-testing](packages/mindie-sd-operator-skill/skills/ascend-op-testing/SKILL.md) | 仅用于 MindIE-SD 算子开发，验证精度、固定输入稳定性和性能。 |
+| [inference-optimization](skills/inference-optimization/SKILL.md) | 定位推理瓶颈，估算优化收益，验证动态 shape、精度与端到端性能，按需配合算子开发和检视。 |
 | [pr-publish](skills/pr-publish/SKILL.md) | 整理英文 PR 正文和各版本实验材料，发布后核对远端结果。 |
 
 三个审查版本可以共存。调用时写明技能名，例如 `$imreview-v3 请审查当前分支相对 main 的改动`。使用 InferMatrixCopilot 或 NPU 实测前，请先按对应技能说明准备服务或设备。
@@ -27,7 +28,7 @@ cd agent-skills
 
 ### 独立技能
 
-`skills/` 下的 6 个目录可单独安装。以 `imreview-v3` 为例，复制整个目录以保留参考资料和配置。目标已存在时跳过，避免覆盖本地修改。
+`skills/` 下的 7 个目录可单独安装。以 `imreview-v3` 为例，复制整个目录以保留参考资料和配置。目标已存在时跳过，避免覆盖本地修改。
 
 ```sh
 skill=imreview-v3

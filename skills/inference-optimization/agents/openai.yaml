@@ -1,0 +1,4 @@
+interface:
+  display_name: "推理框架与模型优化"
+  short_description: "定位推理瓶颈，验证框架与模型优化的性能、精度和动态形状适配"
+  default_prompt: "使用 $inference-optimization 分析当前推理路径，按关键路径收益和风险排序，设计可复现的同机消融与精度验证。"
